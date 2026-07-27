@@ -13,7 +13,7 @@
 title = "Tai Chi resources, mirrored"
 emoji = "❄️"
 description = "This is a clone of the Resources page at ConnectionTaiChi.org, with [Mirror] links added to see the video mirrored"
-url = "connection-taichi-mirrored.md"
+url = "resources"
 date = "2026-07-27"
 status = "Active"
 tags = ["taichi", "web"]
