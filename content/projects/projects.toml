@@ -10,20 +10,29 @@
 #   tags        - List of tags/technologies
 
 [[projects]]
-title = "Example Project"
+title = "Tai Chi resources, mirrored"
 emoji = "❄️"
-description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-url = "https://github.com/example/project"
-date = "2024"
+description = "This is a clone of the Resources page at ConnectionTaiChi.org, with [Mirror] links added to see the video mirrored"
+url = "connection-taichi-mirrored.md"
+date = "2026-07-27"
 status = "Active"
-tags = ["rust", "web", "open-source"]
+tags = ["taichi", "web"]
 
-[[projects]]
-title = "Another example Project"
-emoji = "🎨"
-description = "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos."
-url = "https://example.com"
-image = "project-screenshot.svg"
-date = "2023-2024"
-status = "Completed"
-tags = ["design", "css"]
+# [[projects]]
+# title = "Example Project"
+# emoji = "❄️"
+# description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+# url = "https://github.com/example/project"
+# date = "2024"
+# status = "Active"
+# tags = ["rust", "web", "open-source"]
+# 
+# [[projects]]
+# title = "Another example Project"
+# emoji = "🎨"
+# description = "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos."
+# url = "https://example.com"
+# image = "project-screenshot.svg"
+# date = "2023-2024"
+# status = "Completed"
+# tags = ["design", "css"]
