@@ -5,7 +5,7 @@ slug: "taichiresources"
 
 ## Intro
 This is a clone of the [Resources](https://connectiontaichi.org/resources/) webpage at [Connection Tai Chi](https://connectiontaichi.org/) with -Mirror- links added
-to see a mirror image of the video.
+to see a mirror image of the video. (This page is not kept up to date to match any changes to the original.)
 
 # Resources to help you on your Tai Chi Journey
 
