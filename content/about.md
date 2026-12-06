@@ -17,4 +17,4 @@ website exists.
 
 This website was created using the [Zola](https://getzola.org) static site generator, with the Austere theme. It is hosted for free at Netlify and the source code is on my [Github](https://github.com/BTMeeks).
 
-More often than not, the contentis written in markdown using the Vim editor.
+More often than not, the content is written in markdown using the Vim editor.
